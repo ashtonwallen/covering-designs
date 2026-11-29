@@ -1,0 +1,17 @@
+C(86,23,7) product [38|48] size 139766
+  i=0: C(38,0,0) size 1  trivial
+  i=0: C(48,23,7) size 1390  data/extracted\48_23_7.txt
+  i=1: C(38,2,1) size 19  trivial
+  i=1: C(48,21,6) size 831  data/extracted\48_21_6.txt
+  i=2: C(38,7,2) size 39  data/extracted\38_7_2.txt
+  i=2: C(48,16,5) size 759  data/extracted\48_16_5.txt
+  i=3: C(38,11,3) size 74  data/extracted\38_11_3.txt
+  i=3: C(48,12,4) size 581  data/extracted\48_12_4.txt
+  i=4: C(38,14,4) size 113  data/extracted\38_14_4.txt
+  i=4: C(48,9,3) size 292  data/extracted\48_9_3.txt
+  i=5: C(38,16,5) size 251  data/extracted\38_16_5.txt
+  i=5: C(48,7,2) size 56  data/extracted\48_7_2.txt
+  i=6: C(38,20,6) size 172  data/extracted\38_20_6.txt
+  i=6: C(48,3,1) size 16  trivial
+  i=7: C(38,23,7) size 188  data/extracted\38_23_7.txt
+  i=7: C(48,0,0) size 1  trivial

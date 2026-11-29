@@ -1,0 +1,10 @@
+certificate certs/derived/C_91_15_5.txt
+sha256 450b18f476363380199ef0ac026f3c6b87e699b9059cab2cf764fdfad90f8ea3
+parameters v=91 k=15 t=5; 48192 blocks listed
+distinct blocks: 48192
+exhaustive: 46504458 t-subsets, 0 not covered
+spot check: 100000 random t-subsets, 0 not covered
+PASS: valid (91,15,5) covering with 48192 blocks
+parameters v=91 k=15 t=5, 46504458 t-subsets
+48192 blocks listed, 0 t-subsets not covered
+PASS: every t-subset covered (48192 blocks listed; duplicates not removed)

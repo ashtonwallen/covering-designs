@@ -1,0 +1,10 @@
+certificate certs/search/C_78_21_3_81.txt
+sha256 07ce26972ea6b482786e7115c2520460e7bad80dfcabe132ba4ac3b92f4b518c
+parameters v=78 k=21 t=3; 81 blocks listed
+distinct blocks: 81
+exhaustive: 76076 t-subsets, 0 not covered
+spot check: 200000 random t-subsets, 0 not covered
+PASS: valid (78,21,3) covering with 81 blocks
+parameters v=78 k=21 t=3, 76076 t-subsets
+81 blocks listed, 0 t-subsets not covered
+PASS: every t-subset covered (81 blocks listed; duplicates not removed)

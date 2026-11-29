@@ -1,0 +1,10 @@
+certificate certs/search/C_82_19_3_134.txt
+sha256 8bb14def594c8e89c94b51799a8ddda80e9435d59cba4ef4b769df721856eec3
+parameters v=82 k=19 t=3; 134 blocks listed
+distinct blocks: 134
+exhaustive: 88560 t-subsets, 0 not covered
+spot check: 200000 random t-subsets, 0 not covered
+PASS: valid (82,19,3) covering with 134 blocks
+parameters v=82 k=19 t=3, 88560 t-subsets
+134 blocks listed, 0 t-subsets not covered
+PASS: every t-subset covered (134 blocks listed; duplicates not removed)

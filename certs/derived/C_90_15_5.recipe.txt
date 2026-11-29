@@ -1,0 +1,16 @@
+C(90,15,5) product [35|55] size 45113
+  i=0: C(35,0,0) size 1  trivial
+  i=0: C(55,15,5) size 2521  data/extracted\55_15_5.txt
+  i=1: C(35,2,1) size 18  trivial
+  i=1: C(55,13,4) size 701  runs/held\55_13_4_701.txt
+  i=2: C(35,6,2) size 42  data/extracted\35_6_2.txt
+  i=2: C(55,9,3) size 374  data/extracted\55_9_3.txt
+  i=3: C(35,9,3) size 103  data/extracted\35_9_3.txt
+  i=3: C(55,6,2) size 105  data/extracted\55_6_2.txt
+  i=4: C(35,12,4) size 169  data/extracted\35_12_4.txt
+  i=4: C(55,3,1) size 19  trivial
+  i=5: C(35,15,5) size 240  data/extracted\35_15_5.txt
+  i=5: C(55,0,0) size 1  trivial
+built 45113 distinct blocks
+after strip 45108 blocks
+wrote certs/derived/C_90_15_5.txt

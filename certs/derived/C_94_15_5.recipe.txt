@@ -1,0 +1,16 @@
+C(94,15,5) product [39|55] size 57239
+  i=0: C(39,0,0) size 1  trivial
+  i=0: C(55,15,5) size 2521  data/extracted\55_15_5.txt
+  i=1: C(39,2,1) size 20  trivial
+  i=1: C(55,13,4) size 701  runs/held\55_13_4_701.txt
+  i=2: C(39,6,2) size 54  data/extracted\39_6_2.txt
+  i=2: C(55,9,3) size 374  data/extracted\55_9_3.txt
+  i=3: C(39,9,3) size 139  data/extracted\39_9_3.txt
+  i=3: C(55,6,2) size 105  data/extracted\55_6_2.txt
+  i=4: C(39,13,4) size 195  data/extracted\39_13_4.txt
+  i=4: C(55,2,1) size 28  trivial
+  i=5: C(39,15,5) size 447  data/extracted\39_15_5.txt
+  i=5: C(55,0,0) size 1  trivial
+built 57239 distinct blocks
+after strip 57239 blocks
+wrote certs/derived/C_94_15_5.txt

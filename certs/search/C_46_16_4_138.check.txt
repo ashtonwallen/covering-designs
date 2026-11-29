@@ -1,0 +1,10 @@
+certificate certs/search/C_46_16_4_138.txt
+sha256 0ac3b3d1e03c0bbdcb2d2eabb3484385b141127fbb66dc57d36f70f329c1e030
+parameters v=46 k=16 t=4; 138 blocks listed
+distinct blocks: 138
+exhaustive: 163185 t-subsets, 0 not covered
+spot check: 200000 random t-subsets, 0 not covered
+PASS: valid (46,16,4) covering with 138 blocks
+parameters v=46 k=16 t=4, 163185 t-subsets
+138 blocks listed, 0 t-subsets not covered
+PASS: every t-subset covered (138 blocks listed; duplicates not removed)

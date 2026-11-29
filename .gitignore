@@ -1,0 +1,9 @@
+runs/
+data/extracted/
+data/*.tgz
+*.exe
+.venv/
+__pycache__/
+data/extracted2/
+data/ljcr/covers.json
+data/ljcr/extracted/

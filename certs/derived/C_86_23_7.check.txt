@@ -1,0 +1,3 @@
+parameters v=86 k=23 t=7, 5373200880 t-subsets
+139766 blocks listed, 0 t-subsets not covered
+PASS: every t-subset covered (139766 blocks listed; duplicates not removed)

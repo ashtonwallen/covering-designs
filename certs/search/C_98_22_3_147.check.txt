@@ -1,0 +1,10 @@
+certificate certs/search/C_98_22_3_147.txt
+sha256 354960d1aebb8707f0eccf99049179ea800de5f872f677eb1b56475ca4e832c3
+parameters v=98 k=22 t=3; 147 blocks listed
+distinct blocks: 147
+exhaustive: 152096 t-subsets, 0 not covered
+spot check: 200000 random t-subsets, 0 not covered
+PASS: valid (98,22,3) covering with 147 blocks
+parameters v=98 k=22 t=3, 152096 t-subsets
+147 blocks listed, 0 t-subsets not covered
+PASS: every t-subset covered (147 blocks listed; duplicates not removed)
