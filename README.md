@@ -14,7 +14,7 @@ Eight new upper bounds for covering designs C(v,k,t), the smallest set of k-poin
 | C(94,15,5) | 57,586 | **57,239** | product |
 | C(86,23,7) | 144,905 | **139,766** | product |
 
-The records table moves fast. Several groups run the same kind of search, so some of these may already be beaten.
+Status on 2026-11-29, against the live table: six still beat the listed record. C(78,21,3) is now tied at 81 by someone else, and C(98,22,3) has been beaten (145). Several groups run the same kind of search, so the table moves fast.
 
 ## How
 
